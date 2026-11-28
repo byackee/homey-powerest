@@ -134,3 +134,11 @@ Les profils de consommation viennent du projet
 Stroker et de ses contributeurs, publié sous licence **MIT**. Ils sont téléchargés à l'exécution
 depuis `api.powercalc.nl` et mis en cache localement ; rien n'est redistribué avec cette app.
 Chaque mesure a été prise au wattmètre sur un appareil réel par un contributeur du projet.
+
+## Soutenir l'app ❤️
+
+Cette app est gratuite, écrite et maintenue sur mon temps libre. Si elle vous aide à suivre la consommation électrique de votre maison dans Homey, vous pouvez soutenir le travail :
+
+- ☕ Buy me a coffee : https://buymeacoffee.com/byackee
+- 🌐 Tous mes projets & liens : https://byackee.github.io/
+- 💎 Crypto (EVM — ETH, Base, Polygon, Arbitrum, BNB) : `0x7f57f6ad25c501deb2fcaca863264f593efe31d8`
